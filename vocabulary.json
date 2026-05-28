@@ -1,0 +1,902 @@
+[
+  {
+    "id": "1",
+    "english": "Hello",
+    "chinese": "你好",
+    "enExample": "Hello! Nice to meet you.",
+    "enPronunciation": "/həˈloʊ/",
+    "zhExample": "你好！很高兴认识你。",
+    "zhPinyin": "Nǐ hǎo! Hěn gāoxìng rènshí nǐ."
+  },
+  {
+    "id": "2",
+    "english": "Thank you",
+    "chinese": "谢谢",
+    "enExample": "Thank you for the delicious meal.",
+    "enPronunciation": "/θæŋk juː/",
+    "zhExample": "谢谢你的美味饭菜。",
+    "zhPinyin": "Xièxiè nǐ de měiwèi fàncài."
+  },
+  {
+    "id": "3",
+    "english": "Goodbye",
+    "chinese": "再见",
+    "enExample": "Goodbye, see you tomorrow.",
+    "enPronunciation": "/ˌɡʊdˈbaɪ/",
+    "zhExample": "再见，明天见。",
+    "zhPinyin": "Zàijiàn, míngtiān jiàn."
+  },
+  {
+    "id": "4",
+    "english": "Please",
+    "chinese": "请",
+    "enExample": "Please sit down and have some tea.",
+    "enPronunciation": "/pliːz/",
+    "zhExample": "请坐下喝点茶。",
+    "zhPinyin": "Qǐng zuòxià hē diǎn chá."
+  },
+  {
+    "id": "5",
+    "english": "Good morning",
+    "chinese": "早上好",
+    "enExample": "Good morning, everyone!",
+    "enPronunciation": "/ɡʊd ˈmɔːrnɪŋ/",
+    "zhExample": "大家早上好！",
+    "zhPinyin": "Dàjiā zǎoshàng hǎo!"
+  },
+  {
+    "id": "6",
+    "english": "Sorry",
+    "chinese": "对不起",
+    "enExample": "I am sorry for being late.",
+    "enPronunciation": "/ˈsɑːri/",
+    "zhExample": "对不起，我迟到了。",
+    "zhPinyin": "Duìbùqǐ, wǒ chídào le."
+  },
+  {
+    "id": "7",
+    "english": "My name is",
+    "chinese": "我叫",
+    "enExample": "My name is David.",
+    "enPronunciation": "/maɪ neɪm ɪz/",
+    "zhExample": "我叫大卫。",
+    "zhPinyin": "Wǒ jiào Dàwèi."
+  },
+  {
+    "id": "8",
+    "english": "Yes",
+    "chinese": "是",
+    "enExample": "Yes, I am a software engineer.",
+    "enPronunciation": "/jɛs/",
+    "zhExample": "是的，我是软件工程师。",
+    "zhPinyin": "Shì de, wǒ ... zhèngshì ruǎnjiàn gōngchéngshī."
+  },
+  {
+    "id": "9",
+    "english": "No",
+    "chinese": "不是",
+    "enExample": "No, this is not my mobile phone.",
+    "enPronunciation": "/noʊ/",
+    "zhExample": "不是，这不是我的手机。",
+    "zhPinyin": "Búshì, zhè búshì wǒ de shǒujī."
+  },
+  {
+    "id": "10",
+    "english": "Good",
+    "chinese": "好",
+    "enExample": "The weather is very good today.",
+    "enPronunciation": "/ɡʊd/",
+    "zhExample": "今天天气非常好。",
+    "zhPinyin": "Jīntiān tiānqì fēicháng hǎo."
+  },
+  {
+    "id": "11",
+    "english": "I / Me",
+    "chinese": "我",
+    "enExample": "I like to read books.",
+    "enPronunciation": "/aɪ/",
+    "zhExample": "我喜欢读书。",
+    "zhPinyin": "Wǒ xǐhuān dúshū."
+  },
+  {
+    "id": "12",
+    "english": "You",
+    "chinese": "你",
+    "enExample": "Do you understand Chinese?",
+    "enPronunciation": "/juː/",
+    "zhExample": "你懂中文吗？",
+    "zhPinyin": "Nǐ dǒng Zhōngwén ma?"
+  },
+  {
+    "id": "13",
+    "english": "He / Him",
+    "chinese": "他",
+    "enExample": "He is my classmate.",
+    "enPronunciation": "/hiː/",
+    "zhExample": "他是我的同学。",
+    "zhPinyin": "Tā shì wǒ de tóngxué."
+  },
+  {
+    "id": "14",
+    "english": "She / Her",
+    "chinese": "她",
+    "enExample": "She is learning English now.",
+    "enPronunciation": "/ʃiː/",
+    "zhExample": "她现在正在学英语。",
+    "zhPinyin": "Tā xiànzài zhèngzài xué Yīngyǔ."
+  },
+  {
+    "id": "15",
+    "english": "We / Us",
+    "chinese": "我们",
+    "enExample": "We go to school together.",
+    "enPronunciation": "/wiː/",
+    "zhExample": "我们一起去学校。",
+    "zhPinyin": "Wǒmen yīqǐ qù xuéxiào."
+  },
+  {
+    "id": "16",
+    "english": "They / Them",
+    "chinese": "他们",
+    "enExample": "They are playing football.",
+    "enPronunciation": "/ðeɪ/",
+    "zhExample": "他们正在踢足球。",
+    "zhPinyin": "Tāmen zhèngzài tī zúqiú."
+  },
+  {
+    "id": "17",
+    "english": "This",
+    "chinese": "这个",
+    "enExample": "This book is very interesting.",
+    "enPronunciation": "/ðɪs/",
+    "zhExample": "这本书非常有意思。",
+    "zhPinyin": "Zhè běn shū fēicháng yǒu yìsi."
+  },
+  {
+    "id": "18",
+    "english": "That",
+    "chinese": "那个",
+    "enExample": "That store sells delicious food.",
+    "enPronunciation": "/ðæt/",
+    "zhExample": "那个商店卖好吃的食物。",
+    "zhPinyin": "Nà ge shāngdiàn mài hǎochī de shíwù."
+  },
+  {
+    "id": "19",
+    "english": "Who",
+    "chinese": "谁",
+    "enExample": "Who is your favorite teacher?",
+    "enPronunciation": "/huː/",
+    "zhExample": "谁是你最喜欢的老师？",
+    "zhPinyin": "Shéi shì nǐ zuì xǐhuān de lǎoshī?"
+  },
+  {
+    "id": "20",
+    "english": "What",
+    "chinese": "什么",
+    "enExample": "What are you drinking?",
+    "enPronunciation": "/wʌt/",
+    "zhExample": "你正在喝什么？",
+    "zhPinyin": "Nǐ zhèngzài hē shénme?"
+  },
+  {
+    "id": "21",
+    "english": "One",
+    "chinese": "一",
+    "enExample": "I only have one apple.",
+    "enPronunciation": "/wʌn/",
+    "zhExample": "我只有一个苹果。",
+    "zhPinyin": "Wǒ zhǐyǒu yīge píngguǒ."
+  },
+  {
+    "id": "22",
+    "english": "Two",
+    "chinese": "二",
+    "enExample": "He bought two computers.",
+    "enPronunciation": "/tuː/",
+    "zhExample": "他买了两台电脑。",
+    "zhPinyin": "Tā mǎile liǎng tái diànnǎo."
+  },
+  {
+    "id": "23",
+    "english": "Three",
+    "chinese": "三",
+    "enExample": "There are three cats in the yard.",
+    "enPronunciation": "/θriː/",
+    "zhExample": "院子里有三只猫。",
+    "zhPinyin": "Yuànzi lǐ yǒu sān zhī māo."
+  },
+  {
+    "id": "24",
+    "english": "Four",
+    "chinese": "四",
+    "enExample": "There are four seasons in a year.",
+    "enPronunciation": "/fɔːr/",
+    "zhExample": "一年有四个季节。",
+    "zhPinyin": "Yīnián yǒu sì ge jìjié."
+  },
+  {
+    "id": "25",
+    "english": "Five",
+    "chinese": "五",
+    "enExample": "I read five pages of the book.",
+    "enPronunciation": "/faɪv/",
+    "zhExample": "我读了五页书。",
+    "zhPinyin": "Wǒ dúle wǔ yè shū."
+  },
+  {
+    "id": "26",
+    "english": "Six",
+    "chinese": "六",
+    "enExample": "We work six days a week.",
+    "enPronunciation": "/sɪks/",
+    "zhExample": "我们一周工作六天。",
+    "zhPinyin": "Wǒmen yīzhōu gōngzuò liù tiān."
+  },
+  {
+    "id": "27",
+    "english": "Seven",
+    "chinese": "七",
+    "enExample": "There are seven days in a week.",
+    "enPronunciation": "/ˈsɛvən/",
+    "zhExample": "一个星期有七天。",
+    "zhPinyin": "Yīge xīngqī yǒu qī tiān."
+  },
+  {
+    "id": "28",
+    "english": "Eight",
+    "chinese": "八",
+    "enExample": "The store opens at eight o'clock.",
+    "enPronunciation": "/eɪt/",
+    "zhExample": "商店八点钟开门。",
+    "zhPinyin": "Shāngdiàn bā diǎn zhōng kāimén."
+  },
+  {
+    "id": "29",
+    "english": "Nine",
+    "chinese": "九",
+    "enExample": "This lesson has nine paragraphs.",
+    "enPronunciation": "/naɪn/",
+    "zhExample": "这篇课文有九段。",
+    "zhPinyin": "Zhè piān kèwén yǒu jiǔ duàn."
+  },
+  {
+    "id": "30",
+    "english": "Ten",
+    "chinese": "十",
+    "enExample": "He has lived here for ten years.",
+    "enPronunciation": "/tɛn/",
+    "zhExample": "他在这里住了十年。",
+    "zhPinyin": "Tā zài zhèlǐ zhùle shí nián."
+  },
+  {
+    "id": "31",
+    "english": "Father",
+    "chinese": "爸爸",
+    "enExample": "My father is a doctor.",
+    "enPronunciation": "/ˈfɑːðər/",
+    "zhExample": "我的爸爸是一名医生。",
+    "zhPinyin": "Wǒ de bàba shì yī míng yīshēng."
+  },
+  {
+    "id": "32",
+    "english": "Mother",
+    "chinese": "妈妈",
+    "enExample": "My mother loves green tea.",
+    "enPronunciation": "/ˈmʌðər/",
+    "zhExample": "我的妈妈喜欢绿茶。",
+    "zhPinyin": "Wǒ de māma xǐhuān lǜchá."
+  },
+  {
+    "id": "33",
+    "english": "Elder brother",
+    "chinese": "哥哥",
+    "enExample": "My elder brother is taller than me.",
+    "enPronunciation": "/ˈɛldər ˈbrʌðər/",
+    "zhExample": "我的哥哥比我高。",
+    "zhPinyin": "Wǒ de gēge bǐ wǒ gāo."
+  },
+  {
+    "id": "34",
+    "english": "Elder sister",
+    "chinese": "姐姐",
+    "enExample": "My elder sister teaches Chinese.",
+    "enPronunciation": "/ˈɛldər ˈsɪstər/",
+    "zhExample": "我的姐姐教中文。",
+    "zhPinyin": "Wǒ de jiějie jiāo Zhōngwén."
+  },
+  {
+    "id": "35",
+    "english": "Younger brother",
+    "chinese": "弟弟",
+    "enExample": "My younger brother is seven years old.",
+    "enPronunciation": "/ˈjʌŋɡər ˈbrʌðər/",
+    "zhExample": "我的弟弟今年七岁。",
+    "zhPinyin": "Wǒ de dìdi jīnnián qī suì."
+  },
+  {
+    "id": "36",
+    "english": "Younger sister",
+    "chinese": "妹妹",
+    "enExample": "My younger sister is very cute.",
+    "enPronunciation": "/ˈjʌŋɡər ˈsɪstər/",
+    "zhExample": "我的妹妹非常可爱。",
+    "zhPinyin": "Wǒ de mèimei fēicháng kě'ài."
+  },
+  {
+    "id": "37",
+    "english": "Friend",
+    "chinese": "朋友",
+    "enExample": "He is my best friend.",
+    "enPronunciation": "/frɛnd/",
+    "zhExample": "他是我的好朋友。",
+    "zhPinyin": "Tā shì wǒ de hǎo péngyǒu."
+  },
+  {
+    "id": "38",
+    "english": "Teacher",
+    "chinese": "老师",
+    "enExample": "Our teacher is very strict.",
+    "enPronunciation": "/ˈtiːtʃər/",
+    "zhExample": "我们的老师非常严格。",
+    "zhPinyin": "Wǒmen de lǎoshī fēicháng yángé."
+  },
+  {
+    "id": "39",
+    "english": "Student",
+    "chinese": "学生",
+    "enExample": "That school has many students.",
+    "enPronunciation": "/ˈstuːdənt/",
+    "zhExample": "那所学校有很多学生。",
+    "zhPinyin": "Nà suǒ xuéxiào yǒu hěnduō xuésheng."
+  },
+  {
+    "id": "40",
+    "english": "Doctor",
+    "chinese": "医生",
+    "enExample": "The doctor helped the patient.",
+    "enPronunciation": "/ˈdɑːktər/",
+    "zhExample": "医生帮助了病人。",
+    "zhPinyin": "Yīshēng bāngzhù le bìngrén."
+  },
+  {
+    "id": "41",
+    "english": "Eat",
+    "chinese": "吃",
+    "enExample": "We eat noodles for lunch.",
+    "enPronunciation": "/iːt/",
+    "zhExample": "我们中午吃面条。",
+    "zhPinyin": "Wǒmen zhōngwǔ chī miàntiáo."
+  },
+  {
+    "id": "42",
+    "english": "Drink",
+    "chinese": "喝",
+    "enExample": "I like to drink hot coffee.",
+    "enPronunciation": "/drɪŋk/",
+    "zhExample": "我喜欢喝热咖啡。",
+    "zhPinyin": "Wǒ xǐhuān hē rè kāfēi."
+  },
+  {
+    "id": "43",
+    "english": "Go",
+    "chinese": "去",
+    "enExample": "Let's go to the store together.",
+    "enPronunciation": "/ɡoʊ/",
+    "zhExample": "我们一起去商店吧。",
+    "zhPinyin": "Wǒmen yīqǐ qù shāngdiàn ba."
+  },
+  {
+    "id": "44",
+    "english": "Come",
+    "chinese": "来",
+    "enExample": "Please come to my house tomorrow.",
+    "enPronunciation": "/kʌm/",
+    "zhExample": "请明天来我家。",
+    "zhPinyin": "Qǐng míngtiān lái wǒjiā."
+  },
+  {
+    "id": "45",
+    "english": "See / Look",
+    "chinese": "看",
+    "enExample": "I want to see that movie.",
+    "enPronunciation": "/siː/",
+    "zhExample": "我想看那部电影。",
+    "zhPinyin": "Wǒ xiǎng kàn nà bù diànyǐng."
+  },
+  {
+    "id": "46",
+    "english": "Speak / Say",
+    "chinese": "说",
+    "enExample": "He can speak three languages.",
+    "enPronunciation": "/spiːk/",
+    "zhExample": "他会说三种语言。",
+    "zhPinyin": "Tā huì shuō sān zhǒng yǔyán."
+  },
+  {
+    "id": "47",
+    "english": "Read",
+    "chinese": "读",
+    "enExample": "Please read this sentence aloud.",
+    "enPronunciation": "/riːd/",
+    "zhExample": "请大声读这个句子。",
+    "zhPinyin": "Qǐng dàshēng dú zhège jùzi."
+  },
+  {
+    "id": "48",
+    "english": "Write",
+    "chinese": "写",
+    "enExample": "I want to write a letter to my friend.",
+    "enPronunciation": "/raɪt/",
+    "zhExample": "我想给朋友写封信。",
+    "zhPinyin": "Wǒ xiǎng gěi péngyǒu xiě fēng xìn."
+  },
+  {
+    "id": "49",
+    "english": "Sleep",
+    "chinese": "睡觉",
+    "enExample": "I usually sleep early on Sundays.",
+    "enPronunciation": "/sliːp/",
+    "zhExample": "我通常在星期日睡得很早。",
+    "zhPinyin": "Wǒ tōngcháng zài xīngqīrì shuì de hěn zǎo."
+  },
+  {
+    "id": "50",
+    "english": "Buy",
+    "chinese": "买",
+    "enExample": "I want to buy a new phone.",
+    "enPronunciation": "/baɪ/",
+    "zhExample": "我想买一个新手机。",
+    "zhPinyin": "Wǒ xiǎng mǎi yīge xīn shǒujī."
+  },
+  {
+    "id": "51",
+    "english": "Water",
+    "chinese": "水",
+    "enExample": "Drinking enough water is good for your health.",
+    "enPronunciation": "/ˈwɔːtər/",
+    "zhExample": "喝足够的水对身体好。",
+    "zhPinyin": "Hē zúgòu de shuǐ duì shēntǐ hǎo."
+  },
+  {
+    "id": "52",
+    "english": "Tea",
+    "chinese": "茶",
+    "enExample": "Would you like some hot tea?",
+    "enPronunciation": "/tiː/",
+    "zhExample": "你想喝点热茶吗？",
+    "zhPinyin": "Nǐ xiǎng hē diǎn rè chá?"
+  },
+  {
+    "id": "53",
+    "english": "Coffee",
+    "chinese": "咖啡",
+    "enExample": "I need coffee in the morning.",
+    "enPronunciation": "/ˈwɔːtər/",
+    "zhExample": "我早上需要咖啡。",
+    "zhPinyin": "Wǒ zǎoshàng xūyào kāfēi."
+  },
+  {
+    "id": "54",
+    "english": "Milk",
+    "chinese": "牛奶",
+    "enExample": "He drinks milk before bed.",
+    "enPronunciation": "/mɪlk/",
+    "zhExample": "他在睡觉前喝牛奶。",
+    "zhPinyin": "Tā zài shuìjiào qián hē niúnǎi."
+  },
+  {
+    "id": "55",
+    "english": "Apple",
+    "chinese": "苹果",
+    "enExample": "This red apple is sweet.",
+    "enPronunciation": "/ˈæpəl/",
+    "zhExample": "这个红苹果很甜。",
+    "zhPinyin": "Zhège hóng píngguǒ hěn tián."
+  },
+  {
+    "id": "56",
+    "english": "Bread",
+    "chinese": "面包",
+    "enExample": "I eat bread for breakfast.",
+    "enPronunciation": "/brɛd/",
+    "zhExample": "我吃面包作早餐。",
+    "zhPinyin": "Wǒ chī miànbāo zuò zǎocān."
+  },
+  {
+    "id": "57",
+    "english": "Rice",
+    "chinese": "米饭",
+    "enExample": "Chinese people eat rice every day.",
+    "enPronunciation": "/raɪs/",
+    "zhExample": "中国人每天都吃米饭。",
+    "zhPinyin": "Zhōngguórén měitiān dōu chī mǐfàn."
+  },
+  {
+    "id": "58",
+    "english": "Noodles",
+    "chinese": "面条",
+    "enExample": "The chicken noodles are delicious.",
+    "enPronunciation": "/ˈnuːdəlz/",
+    "zhExample": "鸡肉面条非常好吃。",
+    "zhPinyin": "Jīròu miàntiáo fēicháng hǎochī."
+  },
+  {
+    "id": "59",
+    "english": "Meat",
+    "chinese": "肉",
+    "enExample": "He does not eat any meat.",
+    "enPronunciation": "/miːt/",
+    "zhExample": "他不吃任何肉类。",
+    "zhPinyin": "Tā bù chī rènhé ròulèi."
+  },
+  {
+    "id": "60",
+    "english": "Vegetable",
+    "chinese": "蔬菜",
+    "enExample": "We should eat more fresh vegetables.",
+    "enPronunciation": "/ˈvɛdʒtəbəlz/",
+    "zhExample": "我们应该多吃新鲜蔬菜。",
+    "zhPinyin": "Wǒmen yīnggāi duō chī xīnxiān shūcài."
+  },
+  {
+    "id": "61",
+    "english": "Sun",
+    "chinese": "太阳",
+    "enExample": "The sun is rising in the east.",
+    "enPronunciation": "/sʌn/",
+    "zhExample": "太阳正从东方升起。",
+    "zhPinyin": "Tàiyáng zhèng cóng dōngfāng shēngqǐ."
+  },
+  {
+    "id": "62",
+    "english": "Moon",
+    "chinese": "月亮",
+    "enExample": "The moon looks beautiful tonight.",
+    "enPronunciation": "/muːn/",
+    "zhExample": "今晚的月亮看起来很漂亮。",
+    "zhPinyin": "Jīnwǎn de yuèliang kànqǐlái hěn piàoliang."
+  },
+  {
+    "id": "63",
+    "english": "Tree",
+    "chinese": "树",
+    "enExample": "There are green leaves on the tree.",
+    "enPronunciation": "/triː/",
+    "zhExample": "树上有绿色的叶子。",
+    "zhPinyin": "Shù shàng yǒu lǜsè de yèzi."
+  },
+  {
+    "id": "64",
+    "english": "Flower",
+    "chinese": "花",
+    "enExample": "These flowers smell wonderful.",
+    "enPronunciation": "/ˈflaʊər/",
+    "zhExample": "这些花闻起来很香。",
+    "zhPinyin": "Zhèxiē huā wénqǐlái hěn xiāng."
+  },
+  {
+    "id": "65",
+    "english": "Mountain",
+    "chinese": "山",
+    "enExample": "They like climbing high mountains.",
+    "enPronunciation": "/ˈmaʊntən/",
+    "zhExample": "他们喜欢爬高山。",
+    "zhPinyin": "Tāmen xǐhuān pá gāoshān."
+  },
+  {
+    "id": "66",
+    "english": "River",
+    "chinese": "河",
+    "enExample": "The river water is clear and cold.",
+    "enPronunciation": "/ˈrɪvər/",
+    "zhExample": "河水清澈而寒冷。",
+    "zhPinyin": "Héshuǐ qīngchè ér hánlěng."
+  },
+  {
+    "id": "67",
+    "english": "Sky",
+    "chinese": "天空",
+    "enExample": "The sky is clear and blue today.",
+    "enPronunciation": "/skaɪ/",
+    "zhExample": "今天的天空清亮而湛蓝。",
+    "zhPinyin": "Jīntiān de tiānkōng qīngliàng ér zhànlán."
+  },
+  {
+    "id": "68",
+    "english": "Rain",
+    "chinese": "雨",
+    "enExample": "I love the smell of rain.",
+    "enPronunciation": "/reɪn/",
+    "zhExample": "我喜欢下雨的味道。",
+    "zhPinyin": "Wǒ xǐhuān xiàyǔ de wèidào."
+  },
+  {
+    "id": "69",
+    "english": "Wind",
+    "chinese": "风",
+    "enExample": "The strong wind blew away my hat.",
+    "enPronunciation": "/wɪnd/",
+    "zhExample": "大风吹走了我的帽子。",
+    "zhPinyin": "Dàfēng chuīzǒu le wǒ de màozi."
+  },
+  {
+    "id": "70",
+    "english": "Earth / Ground",
+    "chinese": "地",
+    "enExample": "Leaves are falling on the ground.",
+    "enPronunciation": "/ɜːrθ/",
+    "zhExample": "叶子正落在地上。",
+    "zhPinyin": "Yèzi zhèng luò zài dìshàng."
+  },
+  {
+    "id": "71",
+    "english": "Today",
+    "chinese": "今天",
+    "enExample": "Today is my friend's birthday.",
+    "enPronunciation": "/təˈdeɪ/",
+    "zhExample": "今天是我朋友的生日。",
+    "zhPinyin": "Jīntiān"
+  },
+  {
+    "id": "72",
+    "english": "Yesterday",
+    "chinese": "昨天",
+    "enExample": "Yesterday, we visited the museum.",
+    "enPronunciation": "/ˈjɛstərdeɪ/",
+    "zhExample": "昨天，我们参观了博物馆。",
+    "zhPinyin": "Zuótiān, wǒmen cānguān le bówùguǎn."
+  },
+  {
+    "id": "73",
+    "english": "Tomorrow",
+    "chinese": "明天",
+    "enExample": "Tomorrow is Saturday.",
+    "enPronunciation": "/təˈmɑːroʊ/",
+    "zhExample": "明天是星期六。",
+    "zhPinyin": "Míngtiān shì Xīngqīliù."
+  },
+  {
+    "id": "74",
+    "english": "Year",
+    "chinese": "年",
+    "enExample": "A year has twelve months.",
+    "enPronunciation": "/jɪər/",
+    "zhExample": "一年有十二个月。",
+    "zhPinyin": "Yīnián yǒu shí'èr ge yuè."
+  },
+  {
+    "id": "75",
+    "english": "Month",
+    "chinese": "月",
+    "enExample": "I will travel next month.",
+    "enPronunciation": "/mʌnθ/",
+    "zhExample": "我下个月要去旅游。",
+    "zhPinyin": "Wǒ xià ge yuè yào qù lǚyóu."
+  },
+  {
+    "id": "76",
+    "english": "Day / Date",
+    "chinese": "日",
+    "enExample": "What day is today?",
+    "enPronunciation": "/deɪ/",
+    "zhExample": "今天是什么日子？",
+    "zhPinyin": "Jīntiān"
+  },
+  {
+    "id": "77",
+    "english": "Week",
+    "chinese": "星期",
+    "enExample": "He works five days a week.",
+    "enPronunciation": "/wiːk/",
+    "zhExample": "他一个星期工作五天。",
+    "zhPinyin": "Tā"
+  },
+  {
+    "id": "78",
+    "english": "Time",
+    "chinese": "时间",
+    "enExample": "We need more time to finish.",
+    "enPronunciation": "/taɪm/",
+    "zhExample": "我们需要更多时间来完成。",
+    "zhPinyin": "Wǒmen xūyào gèng duō shíjiān lái wánchéng."
+  },
+  {
+    "id": "79",
+    "english": "Now",
+    "chinese": "现在",
+    "enExample": "I am writing a letter now.",
+    "enPronunciation": "/naʊ/",
+    "zhExample": "我现在正在写一封信。",
+    "zhPinyin": "Wǒ xiànzài zhèngzài xiě yī fēng xìn."
+  },
+  {
+    "id": "80",
+    "english": "Morning",
+    "chinese": "早上",
+    "enExample": "I run in the morning.",
+    "enPronunciation": "/ˈmɔːrnɪŋ/",
+    "zhExample": "我在早上跑步。",
+    "zhPinyin": "Wǒ zài zǎoshàng pǎobù."
+  },
+  {
+    "id": "81",
+    "english": "Home",
+    "chinese": "家",
+    "enExample": "My home is not far from here.",
+    "enPronunciation": "/haʊs/",
+    "zhExample": "我的家离这里不远。",
+    "zhPinyin": "Wǒ"
+  },
+  {
+    "id": "82",
+    "english": "School",
+    "chinese": "学校",
+    "enExample": "He walks to school every day.",
+    "enPronunciation": "/skuːl/",
+    "zhExample": "他每天步行去学校。",
+    "zhPinyin": "Tā měitiān bùxíng qù xuéxiào."
+  },
+  {
+    "id": "83",
+    "english": "Computer",
+    "chinese": "电脑",
+    "enExample": "This laptop is very lightweight.",
+    "enPronunciation": "/kəmˈpjuːtər/",
+    "zhExample": "这台电脑非常轻便。",
+    "zhPinyin": "Zhè"
+  },
+  {
+    "id": "84",
+    "english": "Phone",
+    "chinese": "手机",
+    "enExample": "Please check your mobile phone.",
+    "enPronunciation": "/foʊn/",
+    "zhExample": "请检查一下你的手机。",
+    "zhPinyin": "Qǐng jiǎnchá"
+  },
+  {
+    "id": "85",
+    "english": "Book",
+    "chinese": "书",
+    "enExample": "He likes reading books under the tree.",
+    "enPronunciation": "/bʊk/",
+    "zhExample": "他喜欢在大树下读书。",
+    "zhPinyin": "Tā xǐhuān zài"
+  },
+  {
+    "id": "86",
+    "english": "Clothes",
+    "chinese": "衣服",
+    "enExample": "She bought beautiful clothes yesterday.",
+    "enPronunciation": "/kloʊðz/",
+    "zhExample": "她昨天买了漂亮的衣服。",
+    "zhPinyin": "Tā zuótiān mǎile"
+  },
+  {
+    "id": "87",
+    "english": "Dog",
+    "chinese": "狗",
+    "enExample": "My dog is very friendly to people.",
+    "enPronunciation": "/dɔːɡ/",
+    "zhExample": "我的狗对人非常友好。",
+    "zhPinyin": "Wǒ"
+  },
+  {
+    "id": "88",
+    "english": "Cat",
+    "chinese": "猫",
+    "enExample": "The cat is sleeping on the sofa.",
+    "enPronunciation": "/kæt/",
+    "zhExample": "猫正在沙发上睡觉。",
+    "zhPinyin": "Māo zhèngzài shāfā"
+  },
+  {
+    "id": "89",
+    "english": "Store",
+    "chinese": "商店",
+    "enExample": "The store closes late at night.",
+    "enPronunciation": "/stɔːr/",
+    "zhExample": "商店晚上关门很晚。",
+    "zhPinyin": "Shāngdiàn"
+  },
+  {
+    "id": "90",
+    "english": "City",
+    "chinese": "城市",
+    "enExample": "I live in a very big city.",
+    "enPronunciation": "/ˈsɪti/",
+    "zhExample": "我住在一个非常大的城市。",
+    "zhPinyin": "Wǒ zhù"
+  },
+  {
+    "id": "91",
+    "english": "Red",
+    "chinese": "红色",
+    "enExample": "She wears a red dress.",
+    "enPronunciation": "/rɛd/",
+    "zhExample": "她穿了一件红色的连衣裙。",
+    "zhPinyin": "Tā chuānle"
+  },
+  {
+    "id": "92",
+    "english": "Blue",
+    "chinese": "蓝色",
+    "enExample": "The sky is a beautiful blue.",
+    "enPronunciation": "/bluː/",
+    "zhExample": "天空是美丽的蓝色。",
+    "zhPinyin": "Tiānkōng shì měilì"
+  },
+  {
+    "id": "93",
+    "english": "Green",
+    "chinese": "绿色",
+    "enExample": "I like the color of green tea.",
+    "enPronunciation": "/ɡriːn/",
+    "zhExample": "我喜欢绿茶的颜色。",
+    "zhPinyin": "Wǒ xǐhuān"
+  },
+  {
+    "id": "94",
+    "english": "Yellow",
+    "chinese": "黄色",
+    "enExample": "Yellow leaves are falling.",
+    "enPronunciation": "/ˈjɛloʊ/",
+    "zhExample": "黄色的叶子正在飘落。",
+    "zhPinyin": "Huángsè de yèzi"
+  },
+  {
+    "id": "95",
+    "english": "Black",
+    "chinese": "黑色",
+    "enExample": "He has a black car.",
+    "enPronunciation": "/blæk/",
+    "zhExample": "他有一辆黑色的汽车。",
+    "zhPinyin": "Tā"
+  },
+  {
+    "id": "96",
+    "english": "White",
+    "chinese": "白色",
+    "enExample": "Snow is white and clean.",
+    "enPronunciation": "/waɪt/",
+    "zhExample": "雪是白色的、干净的。",
+    "zhPinyin": "Xuě shì báisè de"
+  },
+  {
+    "id": "97",
+    "english": "Happy",
+    "chinese": "快乐",
+    "enExample": "Have a happy birthday!",
+    "enPronunciation": "/ˈhæpi/",
+    "zhExample": "祝你生日快乐！",
+    "zhPinyin": "Zhù nǐ"
+  },
+  {
+    "id": "98",
+    "english": "Big",
+    "chinese": "大",
+    "enExample": "This elephant is very big.",
+    "enPronunciation": "/bɪɡ/",
+    "zhExample": "这只大象非常大。",
+    "zhPinyin": "Zhè"
+  },
+  {
+    "id": "99",
+    "english": "Small",
+    "chinese": "小",
+    "enExample": "That bird is extremely small.",
+    "enPronunciation": "/smɔːl/",
+    "zhExample": "那只鸟非常小。",
+    "zhPinyin": "Nà"
+  },
+  {
+    "id": "100",
+    "english": "Love",
+    "chinese": "爱",
+    "enExample": "I love learning Chinese.",
+    "enPronunciation": "/lʌv/",
+    "zhExample": "我热爱学习中文。",
+    "zhPinyin": "Wǒ rè'ài xuéxí Zhōngwén."
+  }
+]
